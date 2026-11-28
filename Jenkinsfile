@@ -26,6 +26,7 @@ pipeline {
       steps {
         sh 'java -version'
         sh 'mvn -B --version'
+        sh 'echo $BRANCH_NAME'
       }
     }
     stage('Build') {
