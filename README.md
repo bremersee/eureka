@@ -13,4 +13,4 @@ This eureka server is more or less a plain Spring Cloud Eureka Server:
 
 ## Maven Site
 
-[Maven-Site](https://bremersee.github.io/eureka/1.3.1/index.html)
+[Maven-Site](https://bremersee.github.io/eureka/1.3.2-SNAPSHOT/index.html)
