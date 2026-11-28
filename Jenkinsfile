@@ -8,10 +8,10 @@ pipeline {
     NAME = 'eureka'
     DOCKER_IMAGE = 'bremersee/eureka'
     DOCKER_HOSTS = 'app1 app2'
-    DOCKER_PUSH = false
-    DEPLOY_ON_APP_SERVER = false
-    DEPLOY_ON_DATA = false
-    SITE = false
+    DOCKER_PUSH = true
+    DEPLOY_ON_APP_SERVER = true
+    DEPLOY_ON_DATA = true
+    SITE = true
     CLEAN = true
   }
   tools {
@@ -26,6 +26,7 @@ pipeline {
       steps {
         sh 'java -version'
         sh 'mvn -B --version'
+        sh 'echo $BRANCH_NAME'
       }
     }
     stage('Build') {
